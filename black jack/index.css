@@ -1,0 +1,64 @@
+
+
+:root{
+    font-family: sans-serif;
+}
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background: rgb(3, 188, 68);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    color: white;
+    position: relative;
+}
+button{
+    height: 48px;
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: yellow;
+    border: none;
+    cursor: pointer;
+}
+
+.title{
+    color: rgb(255, 177, 0);
+    text-align: center;
+}
+.sub-heading{
+    text-align: center;
+}
+#card-sum,#card-values{
+    font-weight: bold;
+    text-align: center;
+    font-size: 18px;
+}
+button:hover{
+    color: yellow;
+    background-color: green;
+    transition-duration: 1.2s;
+}
+#result{
+    color: yellow;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+
+}
+.wrapper{
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
